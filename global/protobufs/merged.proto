@@ -8692,7 +8692,7 @@ message rpc {
 				int32 position_x_permil = 3;
 				int32 position_y_permil = 4;
 				int32 scale_permil = 5;
-				int32 rotation_permil = 6 [(buf.validate.field).int32.lt = 360000, (buf.validate.field).int32.gte = 0];
+				int32 rotation_permil = 6 [(buf.validate.field).int32.lte = 360000, (buf.validate.field).int32.gte = 0];
 				int32 layer = 7 [(buf.validate.field).int32.lte = 30, (buf.validate.field).int32.gte = 0];
 			}
 
